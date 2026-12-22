@@ -22,6 +22,7 @@ I investigated a 17,239-packet capture, checked Snort and Suricata alerts agains
 | --- | --- |
 | [Mini SOC Lab](https://github.com/ayaankazi015/Mini-SOC-Lab) | Windows event correlation, Wazuh rules, and alert triage |
 | [Network Traffic Analysis & Digital Forensics](https://github.com/ayaankazi015/network-traffic-analysis-and-digital-forensics) | Wireshark investigations covering suspected Cerber ransomware and malware delivery |
+| [Phishing Analysis](https://github.com/ayaankazi015/Phishing-Analysis) | Email header investigations covering SPF, DKIM, DMARC and sender verification |
 | [File Integrity Monitoring Dashboard](https://github.com/ayaankazi015/file-integrity-monitoring-dashboard) | A PHP and MySQL dashboard that compares file hashes against a baseline and records scan history |
 
 ## Training
